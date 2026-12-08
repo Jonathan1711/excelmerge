@@ -36,7 +36,7 @@ namespace excelmerge
                 string dateiname = Path.GetFileName(pfad);
 
                 // Gesamtdatei und Excel-Temporaerdateien ueberspringen
-                if (dateiname.StartsWith("Fahrtenbuch_Gesamt") || dateiname.StartsWith("~$"))
+                if (dateiname.StartsWith("Fahrtenbuch_Gesamt"))
                 {
                     continue;
                 }
